@@ -1,4 +1,6 @@
 - missing config file to run properly (private)
 - app was running until end of Red Hat Openshift v2
 - could be found at tmoolympus-tmowebpage.rhcloud.com
-- will deploy it at Red Hat Openshift v3 when I find some spare time
+- ~~will deploy it at Red Hat Openshift v3 when I find some spare time~~
+- migrated from Red Hat Opensift v2 to v3 at the end of February: [link to page](http://tmo-tmo.7e14.starter-us-west-2.openshiftapps.com/)
+- status: __running__
